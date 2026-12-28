@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "tvc_fc")(type "KiCad")(uri "${KIPRJMOD}/tvc_fc.pretty")(options "")(descr "TVC flight computer footprints"))
+)

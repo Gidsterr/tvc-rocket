@@ -1,0 +1,36 @@
+== layout v1.1 ==
+static overlaps (mm^3): none
+min gap mm (negative = overlap mm^3) per pose (pitch,yaw):
+pair                                  (0, 0)(-7.0, -7.0) (-7.0, 7.0) (7.0, -7.0)  (7.0, 7.0)    (7.0, 0)   (-7.0, 0)    (0, 7.0)   (0, -7.0)
+motor_mount / inner_ring                1.05        0.97        0.97        0.97        0.97        1.05        1.05        0.97        0.97
+inner_ring / outer_ring                 1.50        0.94        0.94        0.94        0.94        0.94        0.94        1.50        1.50
+motor_mount / outer_ring                5.00        5.78        0.89        5.78        0.89        4.54        4.54        1.32        6.31
+motor_mount / servo_frame               3.00        1.45        1.49        1.45        1.49        1.07        1.07        3.00        3.14
+inner_ring / servo_frame                3.00        3.00        3.00        3.14        3.14        3.14        3.00        3.00        3.00
+motor_mount / pitch_servo              10.65       10.06       11.91        8.29        8.76        8.83       12.00       10.53        9.68
+motor_mount / yaw_servo                35.25       32.88       34.31       33.26       35.22       34.95       34.10       35.72       33.43
+inner_ring / pitch_servo               36.66       39.23       39.23       33.97       33.97       33.97       39.23       36.66       36.66
+motor / tube                           17.98        5.49        5.49        5.49        5.49        9.07        9.07        9.07        9.07
+motor_mount / tube                      2.83        2.39        0.94        2.39        0.94        2.58        2.58        1.11        4.51
+pitch_servo vs servo_frame: 0.62   vs tube: 3.75
+yaw_servo vs servo_frame: 0.62   vs tube: 3.75
+pitch rod: length 51.0 mm, angle off axis 16.0 deg, horn ball r = 27.5
+yaw rod: length 86.2 mm, angle off axis 9.4 deg, horn ball r = 27.5
+
+recovery bay 270-385 = 115 mm; clear bore through latch ring r = 22.2 mm -> chute pack diameter 42.4 mm
+stack: spring 25 + cord 19 mm (packing fraction 0.3)
+  24 in chute ~17.9 g, packed    52 cm3 = 42 x  37 mm -> spare   +33 mm
+  30 in chute ~28.0 g, packed    82 cm3 = 42 x  58 mm -> spare   +13 mm
+  36 in chute ~40.3 g, packed   118 cm3 = 42 x  84 mm -> spare   -13 mm
+
+printed part solid volume / mass at 100% infill (upper bound):
+  nose            54.4 cm3    67.4 g
+  latch_ring      18.8 cm3    23.8 g
+  sled            52.6 cm3    65.3 g
+  servo_frame     58.9 cm3    74.7 g
+  outer_ring      17.9 cm3    22.7 g
+  inner_ring       6.6 cm3     8.4 g
+  motor_mount     36.3 cm3    43.6 g
+  retainer         1.6 cm3     1.9 g
+  fin_can         56.9 cm3    70.6 g
+exported to D:\Claude\TVCRocket\cad\exports

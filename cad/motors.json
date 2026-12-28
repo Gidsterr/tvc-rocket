@@ -1,0 +1,790 @@
+{
+  "results": [
+    {
+      "motorId": "5f4294d200023100000003f2",
+      "simfileId": "5f923edb1bca5800041716ab",
+      "format": "RockSim",
+      "source": "user",
+      "license": "PD",
+      "uploadDate": "2020-10-23",
+      "samples": [
+        {
+          "time": 0,
+          "thrust": 0
+        },
+        {
+          "time": 0.148,
+          "thrust": 7.638
+        },
+        {
+          "time": 0.228,
+          "thrust": 12.253
+        },
+        {
+          "time": 0.294,
+          "thrust": 16.391
+        },
+        {
+          "time": 0.353,
+          "thrust": 20.21
+        },
+        {
+          "time": 0.382,
+          "thrust": 22.756
+        },
+        {
+          "time": 0.419,
+          "thrust": 25.26
+        },
+        {
+          "time": 0.477,
+          "thrust": 23.074
+        },
+        {
+          "time": 0.52,
+          "thrust": 20.845
+        },
+        {
+          "time": 0.593,
+          "thrust": 19.093
+        },
+        {
+          "time": 0.688,
+          "thrust": 17.5
+        },
+        {
+          "time": 0.855,
+          "thrust": 16.225
+        },
+        {
+          "time": 1.037,
+          "thrust": 15.427
+        },
+        {
+          "time": 1.205,
+          "thrust": 14.948
+        },
+        {
+          "time": 1.423,
+          "thrust": 14.627
+        },
+        {
+          "time": 1.452,
+          "thrust": 15.741
+        },
+        {
+          "time": 1.503,
+          "thrust": 14.785
+        },
+        {
+          "time": 1.736,
+          "thrust": 14.623
+        },
+        {
+          "time": 1.955,
+          "thrust": 14.303
+        },
+        {
+          "time": 2.21,
+          "thrust": 14.141
+        },
+        {
+          "time": 2.494,
+          "thrust": 13.819
+        },
+        {
+          "time": 2.763,
+          "thrust": 13.338
+        },
+        {
+          "time": 3.12,
+          "thrust": 13.334
+        },
+        {
+          "time": 3.382,
+          "thrust": 13.013
+        },
+        {
+          "time": 3.404,
+          "thrust": 9.352
+        },
+        {
+          "time": 3.418,
+          "thrust": 4.895
+        },
+        {
+          "time": 3.45,
+          "thrust": 0
+        }
+      ],
+      "infoUrl": "/simfiles/5f923edb1bca5800041716ab/",
+      "dataUrl": "/simfiles/5f923edb1bca5800041716ab/download/data.rse",
+      "source_url": "https://www.thrustcurve.org/simfiles/5f923edb1bca5800041716ab/"
+    },
+    {
+      "motorId": "5f4294d200023100000003f8",
+      "simfileId": "5f923e8e1bca580004171651",
+      "format": "RockSim",
+      "source": "user",
+      "license": "PD",
+      "uploadDate": "2020-10-23",
+      "samples": [
+        {
+          "time": 0,
+          "thrust": 0
+        },
+        {
+          "time": 0.15,
+          "thrust": 1.371
+        },
+        {
+          "time": 0.186,
+          "thrust": 1.92
+        },
+        {
+          "time": 0.206,
+          "thrust": 3.387
+        },
+        {
+          "time": 0.242,
+          "thrust": 5.587
+        },
+        {
+          "time": 0.252,
+          "thrust": 7.422
+        },
+        {
+          "time": 0.277,
+          "thrust": 8.705
+        },
+        {
+          "time": 0.333,
+          "thrust": 13.474
+        },
+        {
+          "time": 0.359,
+          "thrust": 15.858
+        },
+        {
+          "time": 0.374,
+          "thrust": 16.592
+        },
+        {
+          "time": 0.394,
+          "thrust": 18.609
+        },
+        {
+          "time": 0.435,
+          "thrust": 21.544
+        },
+        {
+          "time": 0.476,
+          "thrust": 24.661
+        },
+        {
+          "time": 0.521,
+          "thrust": 26.44
+        },
+        {
+          "time": 0.643,
+          "thrust": 21.72
+        },
+        {
+          "time": 0.725,
+          "thrust": 20.432
+        },
+        {
+          "time": 0.821,
+          "thrust": 19.511
+        },
+        {
+          "time": 0.898,
+          "thrust": 18.958
+        },
+        {
+          "time": 1.025,
+          "thrust": 18.219
+        },
+        {
+          "time": 1.142,
+          "thrust": 18.032
+        },
+        {
+          "time": 1.259,
+          "thrust": 17.844
+        },
+        {
+          "time": 1.396,
+          "thrust": 17.472
+        },
+        {
+          "time": 1.569,
+          "thrust": 17.282
+        },
+        {
+          "time": 1.757,
+          "thrust": 17.275
+        },
+        {
+          "time": 1.895,
+          "thrust": 17.086
+        },
+        {
+          "time": 2.027,
+          "thrust": 17.816
+        },
+        {
+          "time": 2.042,
+          "thrust": 12.494
+        },
+        {
+          "time": 2.052,
+          "thrust": 8.457
+        },
+        {
+          "time": 2.063,
+          "thrust": 4.97
+        },
+        {
+          "time": 2.09,
+          "thrust": 0
+        }
+      ],
+      "infoUrl": "/simfiles/5f923e8e1bca580004171651/",
+      "dataUrl": "/simfiles/5f923e8e1bca580004171651/download/data.rse",
+      "source_url": "https://www.thrustcurve.org/simfiles/5f923e8e1bca580004171651/"
+    },
+    {
+      "motorId": "5f4294d200023100000003f8",
+      "simfileId": "5f4294d20002e900000007e6",
+      "format": "RASP",
+      "source": "cert",
+      "uploadDate": "2013-08-31",
+      "samples": [
+        {
+          "time": 0.15,
+          "thrust": 1.371
+        },
+        {
+          "time": 0.186,
+          "thrust": 1.92
+        },
+        {
+          "time": 0.206,
+          "thrust": 3.387
+        },
+        {
+          "time": 0.242,
+          "thrust": 5.587
+        },
+        {
+          "time": 0.252,
+          "thrust": 7.422
+        },
+        {
+          "time": 0.277,
+          "thrust": 8.705
+        },
+        {
+          "time": 0.333,
+          "thrust": 13.474
+        },
+        {
+          "time": 0.359,
+          "thrust": 15.858
+        },
+        {
+          "time": 0.374,
+          "thrust": 16.592
+        },
+        {
+          "time": 0.394,
+          "thrust": 18.609
+        },
+        {
+          "time": 0.435,
+          "thrust": 21.544
+        },
+        {
+          "time": 0.476,
+          "thrust": 24.661
+        },
+        {
+          "time": 0.521,
+          "thrust": 26.44
+        },
+        {
+          "time": 0.643,
+          "thrust": 21.72
+        },
+        {
+          "time": 0.725,
+          "thrust": 20.432
+        },
+        {
+          "time": 0.821,
+          "thrust": 19.511
+        },
+        {
+          "time": 0.898,
+          "thrust": 18.958
+        },
+        {
+          "time": 1.025,
+          "thrust": 18.219
+        },
+        {
+          "time": 1.142,
+          "thrust": 18.032
+        },
+        {
+          "time": 1.259,
+          "thrust": 17.844
+        },
+        {
+          "time": 1.396,
+          "thrust": 17.472
+        },
+        {
+          "time": 1.569,
+          "thrust": 17.282
+        },
+        {
+          "time": 1.757,
+          "thrust": 17.275
+        },
+        {
+          "time": 1.895,
+          "thrust": 17.086
+        },
+        {
+          "time": 2.027,
+          "thrust": 17.816
+        },
+        {
+          "time": 2.042,
+          "thrust": 12.494
+        },
+        {
+          "time": 2.052,
+          "thrust": 8.457
+        },
+        {
+          "time": 2.063,
+          "thrust": 4.97
+        },
+        {
+          "time": 2.09,
+          "thrust": 0
+        }
+      ],
+      "infoUrl": "/simfiles/5f4294d20002e900000007e6/",
+      "dataUrl": "/simfiles/5f4294d20002e900000007e6/download/data.eng",
+      "source_url": "https://www.thrustcurve.org/simfiles/5f4294d20002e900000007e6/"
+    },
+    {
+      "motorId": "5f4294d200023100000003f2",
+      "simfileId": "5f4294d20002e900000007e5",
+      "format": "RASP",
+      "source": "cert",
+      "uploadDate": "2013-08-31",
+      "samples": [
+        {
+          "time": 0.148,
+          "thrust": 7.638
+        },
+        {
+          "time": 0.228,
+          "thrust": 12.253
+        },
+        {
+          "time": 0.294,
+          "thrust": 16.391
+        },
+        {
+          "time": 0.353,
+          "thrust": 20.21
+        },
+        {
+          "time": 0.382,
+          "thrust": 22.756
+        },
+        {
+          "time": 0.419,
+          "thrust": 25.26
+        },
+        {
+          "time": 0.477,
+          "thrust": 23.074
+        },
+        {
+          "time": 0.52,
+          "thrust": 20.845
+        },
+        {
+          "time": 0.593,
+          "thrust": 19.093
+        },
+        {
+          "time": 0.688,
+          "thrust": 17.5
+        },
+        {
+          "time": 0.855,
+          "thrust": 16.225
+        },
+        {
+          "time": 1.037,
+          "thrust": 15.427
+        },
+        {
+          "time": 1.205,
+          "thrust": 14.948
+        },
+        {
+          "time": 1.423,
+          "thrust": 14.627
+        },
+        {
+          "time": 1.452,
+          "thrust": 15.741
+        },
+        {
+          "time": 1.503,
+          "thrust": 14.785
+        },
+        {
+          "time": 1.736,
+          "thrust": 14.623
+        },
+        {
+          "time": 1.955,
+          "thrust": 14.303
+        },
+        {
+          "time": 2.21,
+          "thrust": 14.141
+        },
+        {
+          "time": 2.494,
+          "thrust": 13.819
+        },
+        {
+          "time": 2.763,
+          "thrust": 13.338
+        },
+        {
+          "time": 3.12,
+          "thrust": 13.334
+        },
+        {
+          "time": 3.382,
+          "thrust": 13.013
+        },
+        {
+          "time": 3.404,
+          "thrust": 9.352
+        },
+        {
+          "time": 3.418,
+          "thrust": 4.895
+        },
+        {
+          "time": 3.45,
+          "thrust": 0
+        }
+      ],
+      "infoUrl": "/simfiles/5f4294d20002e900000007e5/",
+      "dataUrl": "/simfiles/5f4294d20002e900000007e5/download/data.eng",
+      "source_url": "https://www.thrustcurve.org/simfiles/5f4294d20002e900000007e5/"
+    },
+    {
+      "motorId": "5f4294d200023100000003f2",
+      "simfileId": "5f4294d20002e900000007df",
+      "format": "RASP",
+      "source": "cert",
+      "uploadDate": "2013-07-02",
+      "samples": [
+        {
+          "time": 0.063,
+          "thrust": 2.127
+        },
+        {
+          "time": 0.118,
+          "thrust": 4.407
+        },
+        {
+          "time": 0.158,
+          "thrust": 8.359
+        },
+        {
+          "time": 0.228,
+          "thrust": 13.68
+        },
+        {
+          "time": 0.34,
+          "thrust": 20.82
+        },
+        {
+          "time": 0.386,
+          "thrust": 26.75
+        },
+        {
+          "time": 0.425,
+          "thrust": 25.38
+        },
+        {
+          "time": 0.481,
+          "thrust": 22.19
+        },
+        {
+          "time": 0.583,
+          "thrust": 17.93
+        },
+        {
+          "time": 0.883,
+          "thrust": 16.11
+        },
+        {
+          "time": 1.191,
+          "thrust": 14.59
+        },
+        {
+          "time": 1.364,
+          "thrust": 15.35
+        },
+        {
+          "time": 1.569,
+          "thrust": 15.65
+        },
+        {
+          "time": 1.727,
+          "thrust": 14.74
+        },
+        {
+          "time": 2,
+          "thrust": 14.28
+        },
+        {
+          "time": 2.39,
+          "thrust": 13.68
+        },
+        {
+          "time": 2.68,
+          "thrust": 13.08
+        },
+        {
+          "time": 2.96,
+          "thrust": 13.07
+        },
+        {
+          "time": 3.25,
+          "thrust": 13.05
+        },
+        {
+          "time": 3.35,
+          "thrust": 13
+        },
+        {
+          "time": 3.39,
+          "thrust": 7.3
+        },
+        {
+          "time": 3.4,
+          "thrust": 0
+        }
+      ],
+      "infoUrl": "/simfiles/5f4294d20002e900000007df/",
+      "dataUrl": "/simfiles/5f4294d20002e900000007df/download/data.eng",
+      "source_url": "https://www.thrustcurve.org/simfiles/5f4294d20002e900000007df/"
+    },
+    {
+      "motorId": "5f4294d20002310000000020",
+      "simfileId": "5f4294d20002e90000000370",
+      "format": "RockSim",
+      "source": "user",
+      "uploadDate": "2008-06-26",
+      "samples": [
+        {
+          "time": 0,
+          "thrust": 0
+        },
+        {
+          "time": 0.049,
+          "thrust": 2.569
+        },
+        {
+          "time": 0.116,
+          "thrust": 9.369
+        },
+        {
+          "time": 0.184,
+          "thrust": 17.275
+        },
+        {
+          "time": 0.237,
+          "thrust": 24.258
+        },
+        {
+          "time": 0.282,
+          "thrust": 29.73
+        },
+        {
+          "time": 0.297,
+          "thrust": 27.01
+        },
+        {
+          "time": 0.311,
+          "thrust": 22.589
+        },
+        {
+          "time": 0.322,
+          "thrust": 17.99
+        },
+        {
+          "time": 0.348,
+          "thrust": 14.126
+        },
+        {
+          "time": 0.386,
+          "thrust": 12.099
+        },
+        {
+          "time": 0.442,
+          "thrust": 10.808
+        },
+        {
+          "time": 0.546,
+          "thrust": 9.876
+        },
+        {
+          "time": 0.718,
+          "thrust": 9.306
+        },
+        {
+          "time": 0.879,
+          "thrust": 9.105
+        },
+        {
+          "time": 1.066,
+          "thrust": 8.901
+        },
+        {
+          "time": 1.257,
+          "thrust": 8.698
+        },
+        {
+          "time": 1.436,
+          "thrust": 8.31
+        },
+        {
+          "time": 1.59,
+          "thrust": 8.294
+        },
+        {
+          "time": 1.612,
+          "thrust": 4.613
+        },
+        {
+          "time": 1.65,
+          "thrust": 0
+        }
+      ],
+      "infoUrl": "/simfiles/5f4294d20002e90000000370/",
+      "dataUrl": "/simfiles/5f4294d20002e90000000370/download/data.rse",
+      "source_url": "https://www.thrustcurve.org/simfiles/5f4294d20002e90000000370/"
+    },
+    {
+      "motorId": "5f4294d20002310000000020",
+      "simfileId": "5f4294d20002e900000004ea",
+      "format": "RASP",
+      "source": "user",
+      "uploadDate": "2007-01-09",
+      "samples": [
+        {
+          "time": 0.049,
+          "thrust": 2.569
+        },
+        {
+          "time": 0.116,
+          "thrust": 9.369
+        },
+        {
+          "time": 0.184,
+          "thrust": 17.275
+        },
+        {
+          "time": 0.237,
+          "thrust": 24.258
+        },
+        {
+          "time": 0.282,
+          "thrust": 29.73
+        },
+        {
+          "time": 0.297,
+          "thrust": 27.01
+        },
+        {
+          "time": 0.311,
+          "thrust": 22.589
+        },
+        {
+          "time": 0.322,
+          "thrust": 17.99
+        },
+        {
+          "time": 0.348,
+          "thrust": 14.126
+        },
+        {
+          "time": 0.386,
+          "thrust": 12.099
+        },
+        {
+          "time": 0.442,
+          "thrust": 10.808
+        },
+        {
+          "time": 0.546,
+          "thrust": 9.876
+        },
+        {
+          "time": 0.718,
+          "thrust": 9.306
+        },
+        {
+          "time": 0.879,
+          "thrust": 9.105
+        },
+        {
+          "time": 1.066,
+          "thrust": 8.901
+        },
+        {
+          "time": 1.257,
+          "thrust": 8.698
+        },
+        {
+          "time": 1.436,
+          "thrust": 8.31
+        },
+        {
+          "time": 1.59,
+          "thrust": 8.294
+        },
+        {
+          "time": 1.612,
+          "thrust": 4.613
+        },
+        {
+          "time": 1.65,
+          "thrust": 0
+        }
+      ],
+      "infoUrl": "/simfiles/5f4294d20002e900000004ea/",
+      "dataUrl": "/simfiles/5f4294d20002e900000004ea/download/data.eng",
+      "source_url": "https://www.thrustcurve.org/simfiles/5f4294d20002e900000004ea/"
+    }
+  ]
+}
